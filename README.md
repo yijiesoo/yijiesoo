@@ -15,5 +15,7 @@ I too have an interest for modelling and financial technologoies!
 
 ### Other Websites 
 If you are interested in collaborating on other projects, drop me a text on 
+
 *Linkedin URL: www.linkedin.com/in/yi-jie-soo* 
+
 *Email: sooyijie111@gmail.com* 
